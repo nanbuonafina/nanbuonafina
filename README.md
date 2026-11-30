@@ -1,12 +1,6 @@
 <div align="center">
   <h2> i'm nan </h2>
 </div>
-  <br>
-<div align="center">  
-  <a href="mailto:maria.fernanda.ufdc@gmail.com"><img src="https://img.shields.io/badge/Gmail-2e3440?style=for-the-badge&logo=gmail&logoColor=fff" /></a>
-  <a href="https://www.linkedin.com/in/fernanda-trevizane-buonafina/"><img src="https://img.shields.io/badge/LinkedIn-2e3440?style=for-the-badge&logo=linkedin&logoColor=fff" /></a>
-</div>
-
 ---
 
 ### About Me
@@ -21,16 +15,30 @@ With nearly 2 years of professional experience, I specialize in **Robotic Proces
 ### Tech Stack & Tools
 
 <div align="center">
+
+  <!-- linguagens & base -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <!-- IA -->
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openaigym&logoColor=white" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-5C2D91?style=for-the-badge&logo=graphql&logoColor=white" alt="Multi-Agent Systems" />
+  <!-- cloud, DevSecOps & automação -->
   <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/DevSecOps-2E7D32?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="DevSecOps" />
+  <img src="https://img.shields.io/badge/RPA-FA4616?style=for-the-badge&logo=uipath&logoColor=white" alt="RPA" />
+
+  <br><br>
+
+  <!-- certificação -->
+  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+
 </div>
 
 <br>
