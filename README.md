@@ -2,7 +2,6 @@
   <h2> nanda buonafina </h2>
 </div>
 
----
 
 ### About Me
 With nearly 2 years of professional experience, I specialize in **Robotic Process Automation (RPA)** and building secure, production-ready **AI Agents**. My core focus is blending innovation, security, and scalability to solve real-world business challenges.
